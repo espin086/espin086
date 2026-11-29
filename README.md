@@ -21,6 +21,11 @@ An open-source econometrics tool for graduate research at Cal State Fullerton. I
 - **Skills shown:** time-series econometrics, a tested Python package with an automated release pipeline, AI coding agents working under review gates
 - **Tech:** Python CLI, FRED and IMF data, Docker, GitHub Actions (tests, CodeQL, release pipeline)
 
+### [project-template](https://github.com/espin086/project-template) [![CI](https://github.com/espin086/project-template/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/project-template/actions/workflows/ci.yml)
+The starting point for every project I build. One tested Python library is exposed three ways: a CLI, an HTTP API and an MCP server that AI agents can call. It ships with OpenTelemetry tracing, a Docker image, a `uv` tool install, a Homebrew formula, and CI that refuses a merge without tests, a linked issue and a written spec.
+- **Skills shown:** software architecture (a pure core with thin adapters, enforced by tests), developer platforms and golden paths, MCP for AI agents, observability, CI/CD and supply-chain security
+- **Tech:** Python, uv, FastAPI, MCP SDK, Typer, OpenTelemetry, Docker, GitHub Actions, pre-commit, Ruff, OpenSpec
+
 ### [configurable-llm-classifier](https://github.com/espin086/configurable-llm-classifier) [![CI](https://github.com/espin086/configurable-llm-classifier/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/configurable-llm-classifier/actions/workflows/ci.yml)
 An LLM guardrail service. A business team changes what gets flagged by editing a config file, with no engineer and no redeploy.
 - **Skills shown:** platform design, automated model evaluation in CI, Kubernetes deployment
@@ -49,5 +54,6 @@ An optimization API. It finds the lowest-cost diet that meets calorie, macro and
 ## How I work
 
 - **Spec before code.** A change starts as a written proposal, and each requirement gets a test.
+- **One template for every project.** [project-template](https://github.com/espin086/project-template) puts these rules in code, so each new project starts with them.
 - **AI agents under review.** I use Claude Code and Codex daily, behind the same tests, CI checks and review gates as my own code.
 - **Models are tested like code.** A prompt or policy change is scored against a known-answer set before it ships.
