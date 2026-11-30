@@ -11,6 +11,8 @@
 
 ## Featured projects
 
+Applications I run and use, most useful first.
+
 ### [GPT-Jobhunter](https://github.com/espin086/GPT-Jobhunter)
 An AI job-search app. It scores every job posting from 0 to 100% against a resume and rewrites the resume for the target job.
 - **Skills shown:** end-to-end ML product, embeddings and semantic search, API and UI built as separate services
@@ -21,35 +23,39 @@ A real estate investment analyzer that has been used to find, buy and renovate r
 - **Skills shown:** computer vision on listing photos, financial modeling, AWS data pipelines, one tested core exposed as a CLI, an HTTP API, an MCP server and a terminal UI
 - **Tech:** Python, uv, FastAPI, MCP SDK, Typer, Textual, Docker, OpenTelemetry, GitHub Actions, OpenSpec
 
-### [econometrics](https://github.com/espin086/econometrics) [![CI](https://github.com/espin086/econometrics/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/econometrics/actions/workflows/ci.yml)
-An open-source econometrics tool for graduate research at Cal State Fullerton. It pulls FRED and IMF data and estimates structural VAR models of how foreign shocks move a small economy, with published reports on Nicaragua and Brazil.
-- **Skills shown:** time-series econometrics, a tested Python package with an automated release pipeline, AI coding agents working under review gates
-- **Tech:** Python CLI, FRED and IMF data, Docker, GitHub Actions (tests, CodeQL, release pipeline)
-
-### [project-template](https://github.com/espin086/project-template) [![CI](https://github.com/espin086/project-template/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/project-template/actions/workflows/ci.yml)
-The starting point for every project I build. One tested Python library is exposed three ways: a CLI, an HTTP API and an MCP server that AI agents can call. It ships with OpenTelemetry tracing, a Docker image, a `uv` tool install, a Homebrew formula, and CI that refuses a merge without tests, a linked issue and a written spec.
-- **Skills shown:** software architecture (a pure core with thin adapters, enforced by tests), developer platforms and golden paths, MCP for AI agents, observability, CI/CD and supply-chain security
-- **Tech:** Python, uv, FastAPI, MCP SDK, Typer, OpenTelemetry, Docker, GitHub Actions, pre-commit, Ruff, OpenSpec
+### [sobres](https://github.com/AI-Solutions-Lab-LLC/sobres) [![CI](https://github.com/AI-Solutions-Lab-LLC/sobres/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-Solutions-Lab-LLC/sobres/actions/workflows/ci.yml)
+A command-line tool for equity analysis. It pulls market data, optimizes and backtests portfolios, separates alpha from factor exposure, forecasts prices and volatility, and plans goals such as retirement, with a web UI on the same commands. For research and education, not investment advice.
+- **Skills shown:** portfolio optimization (Markowitz, efficient frontier, walk-forward backtests), factor models (CAPM, Fama-French), time-series econometrics (VAR, GARCH), Monte Carlo goal planning, a CLI and web UI generated from one command registry
+- **Tech:** Python, Typer, pandas, SciPy, cvxpy, statsmodels, SQLAlchemy, FastAPI, React, Docker, GitHub Actions, OpenSpec
 
 ### [AutoLearn](https://github.com/espin086/AutoLearn)
 An automated machine learning app. Upload a CSV and it profiles the data, trains and ranks regression, classification or clustering models on a leaderboard, and saves the best one for download and predictions.
 - **Skills shown:** automated ML, exploratory data analysis, model selection and inference, UI and backend built as separate modules
 - **Tech:** Python, PyCaret, YData Profiling, Streamlit, pandas, uv, pytest
 
-### [NewsWaveMetrics](https://github.com/espin086/NewsWaveMetrics)
-A news sentiment and market data tool. It collects ten years of daily stock prices, news stories and US economic indicators, scores the sentiment of each story, and charts them side by side so news can be compared with price moves.
-- **Skills shown:** data pipelines (extract, transform, load), sentiment analysis, time-series analysis and anomaly detection, interactive dashboards
-- **Tech:** Python, Streamlit, Plotly, NLTK (VADER), yfinance, FRED API, statsmodels, SQLite
-
-### [jjutils](https://github.com/espin086/jjutils)
-A Python package of data-wrangling helpers I reuse across my other projects. It reads and writes CSV, Excel, SQLite and BigQuery through classes with one consistent shape, and adds a DataFrame cleaner, data profiling, K-Means clustering with an elbow plot, and panel regression.
-- **Skills shown:** reusable library design, data cleaning, storage backends behind a common interface, clustering and panel econometrics
-- **Tech:** Python, pandas, SQLite, BigQuery, scikit-learn, statsmodels, linearmodels, openpyxl, GitHub Actions
+### [econometrics](https://github.com/espin086/econometrics) [![CI](https://github.com/espin086/econometrics/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/econometrics/actions/workflows/ci.yml)
+An open-source econometrics tool for graduate research at Cal State Fullerton. It pulls FRED and IMF data and estimates structural VAR models of how foreign shocks move a small economy, with published reports on Nicaragua and Brazil.
+- **Skills shown:** time-series econometrics, a tested Python package with an automated release pipeline, AI coding agents working under review gates
+- **Tech:** Python CLI, FRED and IMF data, Docker, GitHub Actions (tests, CodeQL, release pipeline)
 
 ### [rodents](https://github.com/espin086/rodents) [![CI](https://github.com/espin086/rodents/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/rodents/actions/workflows/ci.yml)
 A mouse jiggler with a terminal UI. It moves the pointer and switches browser tabs at random, human-looking intervals during working hours, and you set, start and stop it from one screen with a few keys.
 - **Skills shown:** terminal UI design, a pure core with thin adapters enforced by tests, background threads tested against a fake desktop, spec-driven changes
 - **Tech:** Python, Textual, Typer, PyAutoGUI, uv, GitHub Actions, OpenSpec
+
+## Templates and supporting tools
+
+The template, library and setup that the applications above are built on.
+
+### [project-template](https://github.com/espin086/project-template) [![CI](https://github.com/espin086/project-template/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/project-template/actions/workflows/ci.yml)
+The starting point for every project I build. One tested Python library is exposed three ways: a CLI, an HTTP API and an MCP server that AI agents can call. It ships with OpenTelemetry tracing, a Docker image, a `uv` tool install, a Homebrew formula, and CI that refuses a merge without tests, a linked issue and a written spec.
+- **Skills shown:** software architecture (a pure core with thin adapters, enforced by tests), developer platforms and golden paths, MCP for AI agents, observability, CI/CD and supply-chain security
+- **Tech:** Python, uv, FastAPI, MCP SDK, Typer, OpenTelemetry, Docker, GitHub Actions, pre-commit, Ruff, OpenSpec
+
+### [jjutils](https://github.com/espin086/jjutils)
+A Python package of data-wrangling helpers I reuse across my other projects. It reads and writes CSV, Excel, SQLite and BigQuery through classes with one consistent shape, and adds a DataFrame cleaner, data profiling, K-Means clustering with an elbow plot, and panel regression.
+- **Skills shown:** reusable library design, data cleaning, storage backends behind a common interface, clustering and panel econometrics
+- **Tech:** Python, pandas, SQLite, BigQuery, scikit-learn, statsmodels, linearmodels, openpyxl, GitHub Actions
 
 ### [my-development-environment](https://github.com/espin086/my-development-environment)
 My macOS setup as code. One command installs the tools and links my zsh, tmux and iTerm2 configuration, so a new machine is ready to work on in minutes.
