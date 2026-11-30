@@ -36,6 +36,11 @@ An automated machine learning app. Upload a CSV and it profiles the data, trains
 - **Skills shown:** automated ML, exploratory data analysis, model selection and inference, UI and backend built as separate modules
 - **Tech:** Python, PyCaret, YData Profiling, Streamlit, pandas, uv, pytest
 
+### [NewsWaveMetrics](https://github.com/espin086/NewsWaveMetrics)
+A news sentiment and market data tool. It collects ten years of daily stock prices, news stories and US economic indicators, scores the sentiment of each story, and charts them side by side so news can be compared with price moves.
+- **Skills shown:** data pipelines (extract, transform, load), sentiment analysis, time-series analysis and anomaly detection, interactive dashboards
+- **Tech:** Python, Streamlit, Plotly, NLTK (VADER), yfinance, FRED API, statsmodels, SQLite
+
 ### [rodents](https://github.com/espin086/rodents) [![CI](https://github.com/espin086/rodents/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/rodents/actions/workflows/ci.yml)
 A mouse jiggler with a terminal UI. It moves the pointer and switches browser tabs at random, human-looking intervals during working hours, and you set, start and stop it from one screen with a few keys.
 - **Skills shown:** terminal UI design, a pure core with thin adapters enforced by tests, background threads tested against a fake desktop, spec-driven changes
