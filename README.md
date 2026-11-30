@@ -41,6 +41,11 @@ An optimization API. It finds the lowest-cost diet that meets calorie, macro and
 - **Skills shown:** linear programming, API design, tested and containerized service
 - **Tech:** Python, FastAPI, Docker, Terraform
 
+### [my-development-environment](https://github.com/espin086/my-development-environment)
+My macOS setup as code. One command installs the tools and links my zsh, tmux and iTerm2 configuration, so a new machine is ready to work on in minutes.
+- **Skills shown:** shell scripting, idempotent setup automation, dotfile management
+- **Tech:** Bash, Homebrew, Zsh and Oh My Zsh, tmux, iTerm2
+
 **More:** [adk-and-mcp](https://github.com/espin086/adk-and-mcp) (AI agents on Google ADK and the Model Context Protocol) · [deepseek-ollama-fastapi](https://github.com/espin086/deepseek-ollama-fastapi) (streaming API for a local LLM) · [AIProtoCritic](https://github.com/espin086/AIProtoCritic) (LLM code review for Protobuf schemas) · [EmoTrack](https://github.com/espin086/EmoTrack) (real-time emotion detection from a webcam)
 
 ## Skills
