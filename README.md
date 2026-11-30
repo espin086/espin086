@@ -16,6 +16,11 @@ An AI job-search app. It scores every job posting from 0 to 100% against a resum
 - **Skills shown:** end-to-end ML product, embeddings and semantic search, API and UI built as separate services
 - **Tech:** Python, OpenAI embeddings, FastAPI, Streamlit, SQLite, Docker, GitHub Actions
 
+### [propertybot](https://github.com/espin086/propertybot) [![CI](https://github.com/espin086/propertybot/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/propertybot/actions/workflows/ci.yml)
+A real estate investment analyzer that has been used to find, buy and renovate real estate properties. It estimates what a listed home costs to repair from its size and condition, then computes the return of buying it with cash, with a loan, as a BRRRR deal or as a flip.
+- **Skills shown:** computer vision on listing photos, financial modeling, AWS data pipelines, one tested core exposed as a CLI, an HTTP API, an MCP server and a terminal UI
+- **Tech:** Python, uv, FastAPI, MCP SDK, Typer, Textual, Docker, OpenTelemetry, GitHub Actions, OpenSpec
+
 ### [econometrics](https://github.com/espin086/econometrics) [![CI](https://github.com/espin086/econometrics/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/econometrics/actions/workflows/ci.yml)
 An open-source econometrics tool for graduate research at Cal State Fullerton. It pulls FRED and IMF data and estimates structural VAR models of how foreign shocks move a small economy, with published reports on Nicaragua and Brazil.
 - **Skills shown:** time-series econometrics, a tested Python package with an automated release pipeline, AI coding agents working under review gates
