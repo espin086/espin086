@@ -28,11 +28,6 @@ A command-line tool for equity analysis. It pulls market data, optimizes and bac
 - **Skills shown:** portfolio optimization (Markowitz, efficient frontier, walk-forward backtests), factor models (CAPM, Fama-French), time-series econometrics (VAR, GARCH), Monte Carlo goal planning, a CLI and web UI generated from one command registry
 - **Tech:** Python, Typer, pandas, SciPy, cvxpy, statsmodels, SQLAlchemy, FastAPI, React, Docker, GitHub Actions, OpenSpec
 
-### [AutoLearn](https://github.com/espin086/AutoLearn)
-An automated machine learning app. Upload a CSV and it profiles the data, trains and ranks regression, classification or clustering models on a leaderboard, and saves the best one for download and predictions.
-- **Skills shown:** automated ML, exploratory data analysis, model selection and inference, UI and backend built as separate modules
-- **Tech:** Python, PyCaret, YData Profiling, Streamlit, pandas, uv, pytest
-
 ### [EmoTrack](https://github.com/espin086/EmoTrack)
 A real-time emotion analytics app. It reads your webcam, detects eight emotions with AWS Rekognition, and charts today against a weekly baseline and 12-month trends, with data export to JSON and CSV. It runs as one Streamlit app or as a FastAPI backend with a Streamlit frontend in Docker.
 - **Skills shown:** computer vision on a live video stream, cloud AI APIs, API cost control through frame sampling and batched writes, dashboards, standalone and containerized deployment
@@ -41,6 +36,11 @@ A real-time emotion analytics app. It reads your webcam, detects eight emotions 
 ## Templates and supporting tools
 
 Tools, templates and research that support the applications above.
+
+### [AutoLearn](https://github.com/espin086/AutoLearn)
+An automated machine learning app. Upload a CSV and it profiles the data, trains and ranks regression, classification or clustering models on a leaderboard, and saves the best one for download and predictions.
+- **Skills shown:** automated ML, exploratory data analysis, model selection and inference, UI and backend built as separate modules
+- **Tech:** Python, PyCaret, YData Profiling, Streamlit, pandas, uv, pytest
 
 ### [econometrics](https://github.com/espin086/econometrics) [![CI](https://github.com/espin086/econometrics/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/econometrics/actions/workflows/ci.yml)
 An open-source econometrics tool for graduate research at Cal State Fullerton. It pulls FRED and IMF data and estimates structural VAR models of how foreign shocks move a small economy, with published reports on Nicaragua and Brazil.
