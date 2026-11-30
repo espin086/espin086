@@ -33,24 +33,24 @@ An automated machine learning app. Upload a CSV and it profiles the data, trains
 - **Skills shown:** automated ML, exploratory data analysis, model selection and inference, UI and backend built as separate modules
 - **Tech:** Python, PyCaret, YData Profiling, Streamlit, pandas, uv, pytest
 
-### [rodents](https://github.com/espin086/rodents) [![CI](https://github.com/espin086/rodents/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/rodents/actions/workflows/ci.yml)
-A mouse jiggler with a terminal UI. It moves the pointer and switches browser tabs at random, human-looking intervals during working hours, and you set, start and stop it from one screen with a few keys.
-- **Skills shown:** terminal UI design, a pure core with thin adapters enforced by tests, background threads tested against a fake desktop, spec-driven changes
-- **Tech:** Python, Textual, Typer, PyAutoGUI, uv, GitHub Actions, OpenSpec
-
 ### [EmoTrack](https://github.com/espin086/EmoTrack)
 A real-time emotion analytics app. It reads your webcam, detects eight emotions with AWS Rekognition, and charts today against a weekly baseline and 12-month trends, with data export to JSON and CSV. It runs as one Streamlit app or as a FastAPI backend with a Streamlit frontend in Docker.
 - **Skills shown:** computer vision on a live video stream, cloud AI APIs, API cost control through frame sampling and batched writes, dashboards, standalone and containerized deployment
 - **Tech:** Python, AWS Rekognition, OpenCV, Streamlit, FastAPI, SQLite, Docker, GitHub Actions
+
+## Templates and supporting tools
+
+Tools, templates and research that support the applications above.
 
 ### [econometrics](https://github.com/espin086/econometrics) [![CI](https://github.com/espin086/econometrics/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/econometrics/actions/workflows/ci.yml)
 An open-source econometrics tool for graduate research at Cal State Fullerton. It pulls FRED and IMF data and estimates structural VAR models of how foreign shocks move a small economy, with published reports on Nicaragua and Brazil.
 - **Skills shown:** time-series econometrics, a tested Python package with an automated release pipeline, AI coding agents working under review gates
 - **Tech:** Python CLI, FRED and IMF data, Docker, GitHub Actions (tests, CodeQL, release pipeline)
 
-## Templates and supporting tools
-
-The template, library and setup that the applications above are built on.
+### [rodents](https://github.com/espin086/rodents) [![CI](https://github.com/espin086/rodents/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/rodents/actions/workflows/ci.yml)
+A mouse jiggler with a terminal UI. It moves the pointer and switches browser tabs at random, human-looking intervals during working hours, and you set, start and stop it from one screen with a few keys.
+- **Skills shown:** terminal UI design, a pure core with thin adapters enforced by tests, background threads tested against a fake desktop, spec-driven changes
+- **Tech:** Python, Textual, Typer, PyAutoGUI, uv, GitHub Actions, OpenSpec
 
 ### [project-template](https://github.com/espin086/project-template) [![CI](https://github.com/espin086/project-template/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/project-template/actions/workflows/ci.yml)
 The starting point for every project I build. One tested Python library is exposed three ways: a CLI, an HTTP API and an MCP server that AI agents can call. It ships with OpenTelemetry tracing, a Docker image, a `uv` tool install, a Homebrew formula, and CI that refuses a merge without tests, a linked issue and a written spec.
