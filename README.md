@@ -14,9 +14,14 @@
 Applications I run and use, most useful first.
 
 ### [GPT-Jobhunter](https://github.com/espin086/GPT-Jobhunter)
-An AI job-search app. It scores every job posting from 0 to 100% against a resume and rewrites the resume for the target job.
+An AI job-search app. It scores every job posting from 0 to 100% against a resume, checks the resume against applicant tracking systems, and lists the skills and keywords target jobs ask for that the resume lacks, so you know which skills to build next and how to format it.
 - **Skills shown:** end-to-end ML product, embeddings and semantic search, API and UI built as separate services
 - **Tech:** Python, OpenAI embeddings, FastAPI, Streamlit, SQLite, Docker, GitHub Actions
+
+### [refinery](https://github.com/espin086/refinery)
+A pipeline that turns business text into licensed training data for open-source language models. It removes personal information, pre-labels every record with a model and has people verify a slice, then publishes versioned JSONL datasets with lineage. It can fine-tune a Gemma model on a dataset and tear the training infrastructure down afterwards. It runs serverless on AWS with Terraform. Proof of concept: the code is complete but has not yet been run in a real AWS account.
+- **Skills shown:** PII detection and scrubbing, LLM fine-tuning and evaluation, data labeling workflows, serverless AWS architecture, infrastructure as code, spec-driven development
+- **Tech:** Python, AWS (Lambda, Step Functions, SageMaker, Comprehend, Bedrock), Terraform, Gemma, Typer, pytest, GitHub Actions, OpenSpec
 
 ### [propertybot](https://github.com/espin086/propertybot) [![CI](https://github.com/espin086/propertybot/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/propertybot/actions/workflows/ci.yml)
 A real estate investment analyzer that has been used to find, buy and renovate real estate properties. It estimates what a listed home costs to repair from its size and condition, then computes the return of buying it with cash, with a loan, as a BRRRR deal or as a flip.
