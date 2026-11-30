@@ -31,15 +31,10 @@ The starting point for every project I build. One tested Python library is expos
 - **Skills shown:** software architecture (a pure core with thin adapters, enforced by tests), developer platforms and golden paths, MCP for AI agents, observability, CI/CD and supply-chain security
 - **Tech:** Python, uv, FastAPI, MCP SDK, Typer, OpenTelemetry, Docker, GitHub Actions, pre-commit, Ruff, OpenSpec
 
-### [configurable-llm-classifier](https://github.com/espin086/configurable-llm-classifier) [![CI](https://github.com/espin086/configurable-llm-classifier/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/configurable-llm-classifier/actions/workflows/ci.yml)
-An LLM guardrail service. A business team changes what gets flagged by editing a config file, with no engineer and no redeploy.
-- **Skills shown:** platform design, automated model evaluation in CI, Kubernetes deployment
-- **Tech:** Python, FastAPI, OpenAI API, Docker, Kubernetes, pytest, GitHub Actions
-
-### [SageMakerLlamaGuard](https://github.com/espin086/SageMakerLlamaGuard)
-An AI safety layer on AWS. It deploys Meta's LlamaGuard 3 as an autoscaling endpoint that screens prompts and responses for policy violations.
-- **Skills shown:** responsible AI, AWS ML deployment, infrastructure as code
-- **Tech:** AWS SageMaker, Terraform, IAM, Python
+### [AutoLearn](https://github.com/espin086/AutoLearn)
+An automated machine learning app. Upload a CSV and it profiles the data, trains and ranks regression, classification or clustering models on a leaderboard, and saves the best one for download and predictions.
+- **Skills shown:** automated ML, exploratory data analysis, model selection and inference, UI and backend built as separate modules
+- **Tech:** Python, PyCaret, YData Profiling, Streamlit, pandas, uv, pytest
 
 ### [rodents](https://github.com/espin086/rodents) [![CI](https://github.com/espin086/rodents/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/rodents/actions/workflows/ci.yml)
 A mouse jiggler with a terminal UI. It moves the pointer and switches browser tabs at random, human-looking intervals during working hours, and you set, start and stop it from one screen with a few keys.
