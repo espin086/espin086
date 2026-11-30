@@ -33,15 +33,15 @@ An automated machine learning app. Upload a CSV and it profiles the data, trains
 - **Skills shown:** automated ML, exploratory data analysis, model selection and inference, UI and backend built as separate modules
 - **Tech:** Python, PyCaret, YData Profiling, Streamlit, pandas, uv, pytest
 
-### [econometrics](https://github.com/espin086/econometrics) [![CI](https://github.com/espin086/econometrics/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/econometrics/actions/workflows/ci.yml)
-An open-source econometrics tool for graduate research at Cal State Fullerton. It pulls FRED and IMF data and estimates structural VAR models of how foreign shocks move a small economy, with published reports on Nicaragua and Brazil.
-- **Skills shown:** time-series econometrics, a tested Python package with an automated release pipeline, AI coding agents working under review gates
-- **Tech:** Python CLI, FRED and IMF data, Docker, GitHub Actions (tests, CodeQL, release pipeline)
-
 ### [rodents](https://github.com/espin086/rodents) [![CI](https://github.com/espin086/rodents/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/rodents/actions/workflows/ci.yml)
 A mouse jiggler with a terminal UI. It moves the pointer and switches browser tabs at random, human-looking intervals during working hours, and you set, start and stop it from one screen with a few keys.
 - **Skills shown:** terminal UI design, a pure core with thin adapters enforced by tests, background threads tested against a fake desktop, spec-driven changes
 - **Tech:** Python, Textual, Typer, PyAutoGUI, uv, GitHub Actions, OpenSpec
+
+### [econometrics](https://github.com/espin086/econometrics) [![CI](https://github.com/espin086/econometrics/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/econometrics/actions/workflows/ci.yml)
+An open-source econometrics tool for graduate research at Cal State Fullerton. It pulls FRED and IMF data and estimates structural VAR models of how foreign shocks move a small economy, with published reports on Nicaragua and Brazil.
+- **Skills shown:** time-series econometrics, a tested Python package with an automated release pipeline, AI coding agents working under review gates
+- **Tech:** Python CLI, FRED and IMF data, Docker, GitHub Actions (tests, CodeQL, release pipeline)
 
 ## Templates and supporting tools
 
