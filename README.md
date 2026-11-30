@@ -42,6 +42,11 @@ A real-time emotion analytics app. It reads your webcam, detects eight emotions 
 
 Tools, templates and research that support the applications above.
 
+### [EmoTrack](https://github.com/espin086/EmoTrack)
+A real-time emotion analytics app. It reads your webcam, detects eight emotions with AWS Rekognition, and charts today against a weekly baseline and 12-month trends, with data export to JSON and CSV. It runs as one Streamlit app or as a FastAPI backend with a Streamlit frontend in Docker.
+- **Skills shown:** computer vision on a live video stream, cloud AI APIs, API cost control through frame sampling and batched writes, dashboards, standalone and containerized deployment
+- **Tech:** Python, AWS Rekognition, OpenCV, Streamlit, FastAPI, SQLite, Docker, GitHub Actions
+
 ### [econometrics](https://github.com/espin086/econometrics) [![CI](https://github.com/espin086/econometrics/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/econometrics/actions/workflows/ci.yml)
 An open-source econometrics tool for graduate research at Cal State Fullerton. It pulls FRED and IMF data and estimates structural VAR models of how foreign shocks move a small economy, with published reports on Nicaragua and Brazil.
 - **Skills shown:** time-series econometrics, a tested Python package with an automated release pipeline, AI coding agents working under review gates
