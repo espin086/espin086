@@ -36,10 +36,10 @@ An AI safety layer on AWS. It deploys Meta's LlamaGuard 3 as an autoscaling endp
 - **Skills shown:** responsible AI, AWS ML deployment, infrastructure as code
 - **Tech:** AWS SageMaker, Terraform, IAM, Python
 
-### [api-diet-optimizer](https://github.com/espin086/api-diet-optimizer)
-An optimization API. It finds the lowest-cost diet that meets calorie, macro and budget limits.
-- **Skills shown:** linear programming, API design, tested and containerized service
-- **Tech:** Python, FastAPI, Docker, Terraform
+### [rodents](https://github.com/espin086/rodents) [![CI](https://github.com/espin086/rodents/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/rodents/actions/workflows/ci.yml)
+A mouse jiggler with a terminal UI. It moves the pointer and switches browser tabs at random, human-looking intervals during working hours, and you set, start and stop it from one screen with a few keys.
+- **Skills shown:** terminal UI design, a pure core with thin adapters enforced by tests, background threads tested against a fake desktop, spec-driven changes
+- **Tech:** Python, Textual, Typer, PyAutoGUI, uv, GitHub Actions, OpenSpec
 
 ### [my-development-environment](https://github.com/espin086/my-development-environment)
 My macOS setup as code. One command installs the tools and links my zsh, tmux and iTerm2 configuration, so a new machine is ready to work on in minutes.
