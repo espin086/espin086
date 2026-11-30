@@ -41,6 +41,11 @@ A news sentiment and market data tool. It collects ten years of daily stock pric
 - **Skills shown:** data pipelines (extract, transform, load), sentiment analysis, time-series analysis and anomaly detection, interactive dashboards
 - **Tech:** Python, Streamlit, Plotly, NLTK (VADER), yfinance, FRED API, statsmodels, SQLite
 
+### [jjutils](https://github.com/espin086/jjutils)
+A Python package of data-wrangling helpers I reuse across my other projects. It reads and writes CSV, Excel, SQLite and BigQuery through classes with one consistent shape, and adds a DataFrame cleaner, data profiling, K-Means clustering with an elbow plot, and panel regression.
+- **Skills shown:** reusable library design, data cleaning, storage backends behind a common interface, clustering and panel econometrics
+- **Tech:** Python, pandas, SQLite, BigQuery, scikit-learn, statsmodels, linearmodels, openpyxl, GitHub Actions
+
 ### [rodents](https://github.com/espin086/rodents) [![CI](https://github.com/espin086/rodents/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/rodents/actions/workflows/ci.yml)
 A mouse jiggler with a terminal UI. It moves the pointer and switches browser tabs at random, human-looking intervals during working hours, and you set, start and stop it from one screen with a few keys.
 - **Skills shown:** terminal UI design, a pure core with thin adapters enforced by tests, background threads tested against a fake desktop, spec-driven changes
