@@ -9,7 +9,7 @@
 | **Focus** | LLM applications and agents, model evaluation, MLOps, applied econometrics |
 | **Cloud** | AWS, GCP, Azure |
 | **Core stack** | Python, SQL, FastAPI, Docker, Kubernetes, Terraform, GitHub Actions |
-| **Open source** | [GPT-Jobhunter](https://github.com/espin086/GPT-Jobhunter): 97 stars, 21 forks |
+| **Open source** | [GPT-Jobhunter](https://github.com/espin086/GPT-Jobhunter): 97 stars, 22 forks |
 
 ## Featured projects
 
@@ -27,7 +27,7 @@ Turns the business text a company has the right to license into privacy-cleaned,
 
 ### [GPT-Jobhunter](https://github.com/espin086/GPT-Jobhunter)
 
-![type](https://img.shields.io/badge/type-AI_job_matching-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_use-34d399?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-web_app_%C2%B7_REST_API-8B9BFF?labelColor=0f172a) [![CI](https://github.com/espin086/GPT-Jobhunter/actions/workflows/python_application.yml/badge.svg)](https://github.com/espin086/GPT-Jobhunter/actions/workflows/python_application.yml)
+![type](https://img.shields.io/badge/type-AI_job_matching-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_use-34d399?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-web_app_%C2%B7_REST_API-8B9BFF?labelColor=0f172a)
 
 Upload a resume and every job posting is ranked from 0 to 100% by how well it fits, with an applicant tracking system score, a resume rewrite aimed at the best matches and a board to track applications.
 
@@ -57,9 +57,9 @@ Lets individual investors test a portfolio, a strategy or a retirement plan on r
 
 ### [EmoTrack](https://github.com/espin086/EmoTrack)
 
-![type](https://img.shields.io/badge/type-Expression_analytics-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_development-8B9BFF?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-web_app_%C2%B7_API-8B9BFF?labelColor=0f172a) [![CI](https://github.com/espin086/EmoTrack/actions/workflows/python_application.yml/badge.svg)](https://github.com/espin086/EmoTrack/actions/workflows/python_application.yml)
+![type](https://img.shields.io/badge/type-Expression_analytics-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_development-8B9BFF?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-web_app_%C2%B7_API-8B9BFF?labelColor=0f172a)
 
-Shows which facial expressions your camera picks up and how they shift across days and weeks, with a live session view, period comparisons and export, and every record kept on your own computer.
+Shows which facial expressions your camera picks up and how they shift across days and weeks, with a live session view, period comparisons and export. Camera frames go to AWS Rekognition for analysis; the labels and timestamps stay on your computer.
 
 - **Skills shown:** computer vision on a live video stream, cloud AI APIs, API cost control through frame sampling and batched writes, dashboards, standalone and containerized deployment
 
