@@ -11,11 +11,11 @@
 | **Core stack** | Python, SQL, FastAPI, Docker, Kubernetes, Terraform, GitHub Actions |
 | **Open source** | [GPT-Jobhunter](https://github.com/espin086/GPT-Jobhunter): 97 stars, 22 forks |
 
-## Featured projects
+# Featured projects
 
 Applications I run and use, most useful first. Each card shows what kind of product it is, its status (green: in use, indigo: in development), how it runs, live CI, and what it is built with.
 
-### [refinery](https://github.com/espin086/refinery)
+## 🏭 [refinery](https://github.com/espin086/refinery)
 
 ![type](https://img.shields.io/badge/type-AI_data_pipeline-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_development-8B9BFF?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-CLI_%C2%B7_AWS_serverless-8B9BFF?labelColor=0f172a) [![CI](https://github.com/espin086/refinery/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/refinery/actions/workflows/ci.yml)
 
@@ -25,7 +25,7 @@ Turns the business text a company has the right to license into privacy-cleaned,
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white) ![Gemma](https://img.shields.io/badge/Gemma-4285F4?logo=google&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
-### [GPT-Jobhunter](https://github.com/espin086/GPT-Jobhunter)
+## 💼 [GPT-Jobhunter](https://github.com/espin086/GPT-Jobhunter)
 
 ![type](https://img.shields.io/badge/type-AI_job_matching-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_use-34d399?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-web_app_%C2%B7_REST_API-8B9BFF?labelColor=0f172a)
 
@@ -35,7 +35,7 @@ Upload a resume and every job posting is ranked from 0 to 100% by how well it fi
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-### [propertybot](https://github.com/espin086/propertybot)
+## 🏠 [propertybot](https://github.com/espin086/propertybot)
 
 ![type](https://img.shields.io/badge/type-Real_estate_analysis-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_development-8B9BFF?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-CLI_%C2%B7_API_%C2%B7_MCP_%C2%B7_TUI-8B9BFF?labelColor=0f172a) [![CI](https://github.com/espin086/propertybot/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/propertybot/actions/workflows/ci.yml)
 
@@ -45,7 +45,7 @@ Tells a rental investor what a listed home will cost to repair and what it retur
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white) ![Typer](https://img.shields.io/badge/Typer-000000?logo=typer&logoColor=white) ![Textual](https://img.shields.io/badge/Textual-3F4FD9) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?logo=opentelemetry&logoColor=white)
 
-### [sobres](https://github.com/AI-Solutions-Lab-LLC/sobres)
+## 📈 [sobres](https://github.com/AI-Solutions-Lab-LLC/sobres)
 
 ![type](https://img.shields.io/badge/type-Investment_research-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_use-34d399?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-CLI_%C2%B7_web_UI_%C2%B7_API-8B9BFF?labelColor=0f172a) [![CI](https://github.com/AI-Solutions-Lab-LLC/sobres/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-Solutions-Lab-LLC/sobres/actions/workflows/ci.yml)
 
@@ -55,7 +55,7 @@ Lets individual investors test a portfolio, a strategy or a retirement plan on r
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Typer](https://img.shields.io/badge/Typer-000000?logo=typer&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 
-### [EmoTrack](https://github.com/espin086/EmoTrack)
+## 😊 [EmoTrack](https://github.com/espin086/EmoTrack)
 
 ![type](https://img.shields.io/badge/type-Expression_analytics-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_development-8B9BFF?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-web_app_%C2%B7_API-8B9BFF?labelColor=0f172a)
 
@@ -65,11 +65,11 @@ Shows which facial expressions your camera picks up and how they shift across da
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![AWS Rekognition](https://img.shields.io/badge/AWS_Rekognition-232F3E?logo=amazonwebservices&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
-## Templates and supporting tools
+# Templates and supporting tools
 
 Tools, templates and research that support the applications above.
 
-### [AutoLearn](https://github.com/espin086/AutoLearn)
+## 🤖 [AutoLearn](https://github.com/espin086/AutoLearn)
 
 ![type](https://img.shields.io/badge/type-Automated_ML-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_use-34d399?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-web_app-8B9BFF?labelColor=0f172a)
 
@@ -79,7 +79,7 @@ Upload a CSV file and get a data quality report and a ranked leaderboard of regr
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![PyCaret](https://img.shields.io/badge/PyCaret-1F2937) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![uv](https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white)
 
-### [econometrics](https://github.com/espin086/econometrics)
+## 📊 [econometrics](https://github.com/espin086/econometrics)
 
 ![type](https://img.shields.io/badge/type-Econometrics_toolkit-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_use-34d399?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-CLI_%C2%B7_library-8B9BFF?labelColor=0f172a) [![CI](https://github.com/espin086/econometrics/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/econometrics/actions/workflows/ci.yml)
 
@@ -89,7 +89,7 @@ Helps economists show which foreign variables a small economy can be treated as 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![statsmodels](https://img.shields.io/badge/statsmodels-4051B5) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white) ![Typer](https://img.shields.io/badge/Typer-000000?logo=typer&logoColor=white)
 
-### [rodents](https://github.com/espin086/rodents)
+## 🐭 [rodents](https://github.com/espin086/rodents)
 
 ![type](https://img.shields.io/badge/type-Desktop_utility-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_use-34d399?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-TUI_%C2%B7_CLI-8B9BFF?labelColor=0f172a) [![CI](https://github.com/espin086/rodents/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/rodents/actions/workflows/ci.yml)
 
@@ -99,7 +99,7 @@ Keeps your computer awake and showing as active while you are away, with human-l
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Textual](https://img.shields.io/badge/Textual-3F4FD9) ![Typer](https://img.shields.io/badge/Typer-000000?logo=typer&logoColor=white) ![uv](https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white) ![OpenSpec](https://img.shields.io/badge/OpenSpec-444444)
 
-### [project-template](https://github.com/espin086/project-template)
+## 🧩 [project-template](https://github.com/espin086/project-template)
 
 ![type](https://img.shields.io/badge/type-Project_template-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_use-34d399?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-CLI_%C2%B7_API_%C2%B7_MCP_%C2%B7_TUI-8B9BFF?labelColor=0f172a) [![CI](https://github.com/espin086/project-template/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/project-template/actions/workflows/ci.yml)
 
@@ -109,7 +109,7 @@ Starts a new Python project with the plumbing a production service needs already
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![uv](https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white) ![Textual](https://img.shields.io/badge/Textual-3F4FD9) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?logo=opentelemetry&logoColor=white)
 
-### [jjutils](https://github.com/espin086/jjutils)
+## 🧰 [jjutils](https://github.com/espin086/jjutils)
 
 ![type](https://img.shields.io/badge/type-Data_library-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_use-34d399?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-library-8B9BFF?labelColor=0f172a)
 
@@ -119,7 +119,7 @@ Gives analysts one consistent set of small Python classes to load, clean, profil
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![statsmodels](https://img.shields.io/badge/statsmodels-4051B5) ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?logo=googlebigquery&logoColor=white)
 
-### [my-development-environment](https://github.com/espin086/my-development-environment)
+## 💻 [my-development-environment](https://github.com/espin086/my-development-environment)
 
 ![type](https://img.shields.io/badge/type-Mac_dev_setup-38bdf8?labelColor=0f172a) ![status](https://img.shields.io/badge/status-in_use-34d399?labelColor=0f172a) ![runs as](https://img.shields.io/badge/runs_as-CLI_%C2%B7_TUI-8B9BFF?labelColor=0f172a) [![CI](https://github.com/espin086/my-development-environment/actions/workflows/ci.yml/badge.svg)](https://github.com/espin086/my-development-environment/actions/workflows/ci.yml)
 
@@ -131,7 +131,7 @@ Turns a fresh Mac into a working development machine with one command, and shows
 
 **More:** [adk-and-mcp](https://github.com/espin086/adk-and-mcp) (AI agents on Google ADK and the Model Context Protocol) · [deepseek-ollama-fastapi](https://github.com/espin086/deepseek-ollama-fastapi) (streaming API for a local LLM) · [AIProtoCritic](https://github.com/espin086/AIProtoCritic) (LLM code review for Protobuf schemas)
 
-## Skills
+# Skills
 
 - **AI and ML:** LLM applications, AI agents, embeddings and retrieval, model evaluation, AI safety guardrails, scikit-learn, pandas
 - **LLM platforms:** OpenAI, Claude and Gemini APIs, Google ADK, Model Context Protocol (MCP), LlamaGuard, Ollama
@@ -139,7 +139,7 @@ Turns a fresh Mac into a working development machine with one command, and shows
 - **Cloud and DevOps:** AWS (SageMaker, IAM), GCP (BigQuery), Docker, Kubernetes, Terraform, CI/CD with GitHub Actions
 - **Quantitative:** econometrics (VAR and structural VAR), linear programming and optimization
 
-## How I work
+# How I work
 
 - **Spec before code.** A change starts as a written proposal, and each requirement gets a test.
 - **One template for every project.** [project-template](https://github.com/espin086/project-template) puts these rules in code, so each new project starts with them.
