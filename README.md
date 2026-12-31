@@ -129,7 +129,7 @@ Turns a fresh Mac into a working development machine with one command, and shows
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Homebrew](https://img.shields.io/badge/Homebrew-FBB040?logo=homebrew&logoColor=black) ![tmux](https://img.shields.io/badge/tmux-1BB91F?logo=tmux&logoColor=white) ![Textual](https://img.shields.io/badge/Textual-3F4FD9) ![uv](https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white)
 
-**More:** [adk-and-mcp](https://github.com/espin086/adk-and-mcp) (AI agents on Google ADK and the Model Context Protocol) · [deepseek-ollama-fastapi](https://github.com/espin086/deepseek-ollama-fastapi) (streaming API for a local LLM) · [AIProtoCritic](https://github.com/espin086/AIProtoCritic) (LLM code review for Protobuf schemas)
+**More:** [deepseek-ollama-fastapi](https://github.com/espin086/deepseek-ollama-fastapi) (streaming API for a local LLM) · [AIProtoCritic](https://github.com/espin086/AIProtoCritic) (LLM code review for Protobuf schemas)
 
 # Skills
 
